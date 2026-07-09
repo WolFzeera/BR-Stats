@@ -9,7 +9,6 @@ import {
 } from 'lucide-react';
 import { dataRates, BASE_DATE_2026_MS } from './dataRates';
 
-// Animated Counter Component
 function AnimatedCounter({ value, unit = '', isCurrency = false }) {
   const displayValueRef = useRef(value);
   const [renderValue, setRenderValue] = useState(value);
@@ -47,7 +46,6 @@ function AnimatedCounter({ value, unit = '', isCurrency = false }) {
 
   const formatted = Math.floor(renderValue).toLocaleString('pt-BR');
   
-  // Helper for magnitude
   const getMagnitudeText = (v) => {
     if (v >= 2e12) return 'Trilhões';
     if (v >= 1e12) return 'Trilhão';
@@ -75,7 +73,6 @@ function AnimatedCounter({ value, unit = '', isCurrency = false }) {
   return <>{formatted}{magnitudeSpan}{unitSpan}</>;
 }
 
-// Start of today helper
 const getStartOfTodaySaoPaulo = (timestamp) => {
   const date = new Date(timestamp);
   const formatter = new Intl.DateTimeFormat('en-US', {
@@ -132,7 +129,6 @@ export default function App() {
 
   return (
     <div className="app-container">
-      {/* Header */}
       <header className="header">
         <div className="brand">
           <h1 className="brand-title">
@@ -148,7 +144,6 @@ export default function App() {
         </div>
       </header>
 
-      {/* 1. DEMOGRAFIA */}
       <section className="section">
         <h2 className="section-title"><Users size={20} /> Demografia</h2>
         <div className="section-grid">
@@ -187,7 +182,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* 2. ECONOMIA & CONSUMO DIGITAL */}
       <section className="section">
         <h2 className="section-title"><DollarSign size={20} /> Economia & Mundo Digital</h2>
         <div className="section-grid">
@@ -242,7 +236,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* 3. ENVIRONMENT, HEALTH & HABITS */}
       <section className="section">
         <h2 className="section-title"><Trees size={20} /> Meio Ambiente, Saúde & Hábitos</h2>
         <div className="section-grid">
@@ -297,7 +290,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* 4. JUSTICE & SECURITY */}
       <section className="section">
         <h2 className="section-title"><Scale size={20} /> Justiça & Segurança</h2>
         <div className="section-grid">
@@ -320,7 +312,6 @@ export default function App() {
         </div>
       </section>
 
-      {/* Footer / Transparência */}
       <footer className="footer">
         <div className="footer-top">
           <div className="sources-container" style={{ width: '100%' }}>

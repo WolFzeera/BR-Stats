@@ -1,12 +1,6 @@
-/**
- * BR-Stats Data Config & Rates (Year 2026)
- * Rates calculated per millisecond.
- */
-
 export const BASE_DATE_2026_MS = 1767236400000;
 
 export const dataRates = {
-  // 1. POPULATION & DEMOGRAPHY (Total: 8)
   population: {
     base: 218200000,
     ratePerMs: 0.000035514967,
@@ -56,8 +50,6 @@ export const dataRates = {
     category: "demography",
     sources: ["IBGE"]
   },
-
-  // 2. ECONOMY & DIGITAL (Total: 9)
   taxes: {
     ratePerMs: 120.497209,
     label: "Impostos Arrecadados",
@@ -136,8 +128,6 @@ export const dataRates = {
     category: "economy",
     sources: ["Ministério da Economia"]
   },
-
-  // 3. ENVIRONMENT, HEALTH & HABITS (Total: 12)
   waterConsumed: {
     ratePerMs: 507.35,
     label: "Água Tratada Consumida",
@@ -218,8 +208,6 @@ export const dataRates = {
     isSensitive: true,
     sources: ["DATASUS / CVV 188"]
   },
-
-  // 4. JUSTICE & SECURITY (Total: 4)
   legalCases: {
     ratePerMs: 0.000983,
     label: "Novos Processos Judiciais",
