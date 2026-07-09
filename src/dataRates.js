@@ -104,6 +104,26 @@ export const dataRates = {
     category: "economy",
     sources: ["ABComm"]
   },
+  creditCardVolume: {
+    ratePerMs: 76.1035,
+    label: "Compras no Cartão de Crédito",
+    category: "economy",
+    isCurrency: true,
+    sources: ["Abecs"]
+  },
+  agroExports: {
+    ratePerMs: 26.16,
+    label: "Exportações do Agronegócio",
+    category: "economy",
+    isCurrency: true,
+    sources: ["CNA / MAPA"]
+  },
+  appDownloads: {
+    ratePerMs: 0.31709,
+    label: "Downloads de Aplicativos Mobile",
+    category: "economy",
+    sources: ["Data.ai"]
+  },
   smartphones: {
     ratePerMs: 0.001268391,
     label: "Smartphones Vendidos",

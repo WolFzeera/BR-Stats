@@ -4,7 +4,8 @@ import {
   Info, Zap, CreditCard, Briefcase, Trash2, Coffee, Scale, Car,
   HeartHandshake, Scissors, TrendingDown, Landmark, MessageCircle, 
   Beef, Beer, Pill, Crosshair, AlertTriangle,
-  PlaneTakeoff, UserCheck, UserPlus, ShoppingCart, Droplets, Leaf, Activity
+  PlaneTakeoff, UserCheck, UserPlus, ShoppingCart, Droplets, Leaf, Activity,
+  Wallet, Tractor, DownloadCloud
 } from 'lucide-react';
 import { dataRates, BASE_DATE_2026_MS } from './dataRates';
 
@@ -213,6 +214,18 @@ export default function App() {
           <div className="card">
             <div className="card-header"><span className="card-title">{dataRates.ecommerceOrders.label}</span><ShoppingCart className="card-icon" size={18} /></div>
             <div className="card-body"><div className="counter-value"><AnimatedCounter value={elapsedMs * dataRates.ecommerceOrders.ratePerMs} /></div><div className="card-subtext"><span className="subtext-label">Hoje:</span><span className="subtext-value">+<AnimatedCounter value={elapsedMsToday * dataRates.ecommerceOrders.ratePerMs} /></span></div></div>
+          </div>
+          <div className="card">
+            <div className="card-header"><span className="card-title">{dataRates.creditCardVolume.label}</span><Wallet className="card-icon" size={18} /></div>
+            <div className="card-body"><div className="counter-value currency" style={{color: 'var(--accent)'}}><AnimatedCounter value={elapsedMs * dataRates.creditCardVolume.ratePerMs} isCurrency /></div><div className="card-subtext"><span className="subtext-label">Hoje:</span><span className="subtext-value" style={{color: 'var(--accent)'}}>R$ <AnimatedCounter value={elapsedMsToday * dataRates.creditCardVolume.ratePerMs} isCurrency /></span></div></div>
+          </div>
+          <div className="card">
+            <div className="card-header"><span className="card-title">{dataRates.agroExports.label}</span><Tractor className="card-icon" size={18} /></div>
+            <div className="card-body"><div className="counter-value currency" style={{color: 'var(--text-primary)'}}><AnimatedCounter value={elapsedMs * dataRates.agroExports.ratePerMs} isCurrency /></div><div className="card-subtext"><span className="subtext-label">Hoje:</span><span className="subtext-value" style={{color: 'var(--text-primary)'}}>R$ <AnimatedCounter value={elapsedMsToday * dataRates.agroExports.ratePerMs} isCurrency /></span></div></div>
+          </div>
+          <div className="card">
+            <div className="card-header"><span className="card-title">{dataRates.appDownloads.label}</span><DownloadCloud className="card-icon" size={18} /></div>
+            <div className="card-body"><div className="counter-value" style={{color: 'var(--accent-blue)'}}><AnimatedCounter value={elapsedMs * dataRates.appDownloads.ratePerMs} /></div><div className="card-subtext"><span className="subtext-label">Hoje:</span><span className="subtext-value" style={{color: 'var(--accent-blue)'}}>+<AnimatedCounter value={elapsedMsToday * dataRates.appDownloads.ratePerMs} /></span></div></div>
           </div>
           <div className="card">
             <div className="card-header"><span className="card-title">{dataRates.whatsapp.label}</span><MessageCircle className="card-icon" size={18} /></div>
